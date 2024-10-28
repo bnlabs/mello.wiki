@@ -2,4 +2,4 @@
 
 # Integration test
 
-# E2e test
+# End-to-end test
