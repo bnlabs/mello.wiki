@@ -1,3 +1,5 @@
-# Unit testing
+# Unit test
 
-# E2e testing
+# Integration test
+
+# E2e test
