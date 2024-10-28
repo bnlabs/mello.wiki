@@ -1,6 +1,7 @@
 # Prerequisites
 - NodeJS
 - Typescript
+- npm or pnpm (pnpm preferred for local development)
 
 # Setup
 1. Clone the project: `git clone https://github.com/bnlabs/mello.git`
@@ -11,3 +12,6 @@
  - `LIVEKIT_API_KEY`
  - `LIVEKIT_API_SECRET`
  - `LIVEKIT_WS_URL`
+
+6. Install dependencies: `pnpm run i`
+7. Run the project: `pnpm run dev`
